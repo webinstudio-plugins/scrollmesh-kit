@@ -1,0 +1,263 @@
+{
+  "benchmark_version": "0.1.0",
+  "seed": 202612,
+  "physical_model": {
+    "voxelsize_um": 7.91,
+    "scale": [
+      0.05,
+      0.05
+    ],
+    "nominal_step_vx": 20.0,
+    "inner_radius_vx": 280.0,
+    "inter_wrap_gap_vx": 18.0,
+    "ellipticity": [
+      1.08,
+      0.93
+    ]
+  },
+  "peak_rss_mb": 190.95,
+  "scenarios": [
+    {
+      "scenario": "cross_wrap_blister",
+      "grid_shape": [
+        120,
+        160
+      ],
+      "valid_vertices_before": 19200,
+      "valid_vertices_after": 19200,
+      "wall_ms": 1058.44,
+      "vertices_per_sec": 18139.9,
+      "repair_stats": {
+        "elapsed_ms": 1057.24,
+        "vertices_per_sec": 18160.6,
+        "excised_vertices": 430,
+        "inpainted_vertices": 430,
+        "relax_iterations": 5,
+        "surface_drift_rmse_vx": 0.0,
+        "surface_drift_p95_vx": 0.0,
+        "surface_drift_max_vx": 0.0,
+        "before_health_score": 85.57,
+        "after_health_score": 100.0,
+        "before_sheet_jump_edges": 142,
+        "after_sheet_jump_edges": 0,
+        "before_flipped_quads": 10,
+        "after_flipped_quads": 0,
+        "before_self_intersection_vertices": 826,
+        "after_self_intersection_vertices": 0,
+        "before_iso_stretch_median": 1.0176,
+        "after_iso_stretch_median": 1.0154,
+        "before_iso_stretch_p95": 1.028,
+        "after_iso_stretch_p95": 1.0279,
+        "before_sym_dirichlet_p95": 2.0015,
+        "after_sym_dirichlet_p95": 2.0015
+      },
+      "sheet_jump_detection": {
+        "tp": 142,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "analytic_manifold_rmse_vx": 0.0828,
+      "analytic_manifold_p95_vx": 0.0558,
+      "analytic_manifold_max_vx": 1.5964,
+      "jump_elimination_pct": 100.0,
+      "flip_elimination_pct": 100.0,
+      "self_intersection_elimination_pct": 100.0
+    },
+    {
+      "scenario": "half_sheet_wrap_switch",
+      "grid_shape": [
+        120,
+        160
+      ],
+      "valid_vertices_before": 19200,
+      "valid_vertices_after": 12923,
+      "wall_ms": 809.68,
+      "vertices_per_sec": 15960.7,
+      "repair_stats": {
+        "elapsed_ms": 808.91,
+        "vertices_per_sec": 15975.8,
+        "excised_vertices": 6277,
+        "inpainted_vertices": 0,
+        "relax_iterations": 6,
+        "surface_drift_rmse_vx": 0.0,
+        "surface_drift_p95_vx": 0.0,
+        "surface_drift_max_vx": 0.0,
+        "before_health_score": 94.39,
+        "after_health_score": 100.0,
+        "before_sheet_jump_edges": 162,
+        "after_sheet_jump_edges": 0,
+        "before_flipped_quads": 0,
+        "after_flipped_quads": 0,
+        "before_self_intersection_vertices": 0,
+        "after_self_intersection_vertices": 0,
+        "before_iso_stretch_median": 1.0237,
+        "after_iso_stretch_median": 1.0151,
+        "before_iso_stretch_p95": 1.0803,
+        "after_iso_stretch_p95": 1.0278,
+        "before_sym_dirichlet_p95": 2.012,
+        "after_sym_dirichlet_p95": 2.0015
+      },
+      "sheet_jump_detection": {
+        "tp": 162,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "analytic_manifold_rmse_vx": 0.0212,
+      "analytic_manifold_p95_vx": 0.0502,
+      "analytic_manifold_max_vx": 0.1081,
+      "jump_elimination_pct": 100.0,
+      "flip_elimination_pct": 100.0,
+      "self_intersection_elimination_pct": 100.0,
+      "split_components_recovered": 2,
+      "split_component_sizes": [
+        12924,
+        6276
+      ]
+    },
+    {
+      "scenario": "local_foldover_selfx",
+      "grid_shape": [
+        120,
+        160
+      ],
+      "valid_vertices_before": 19200,
+      "valid_vertices_after": 19200,
+      "wall_ms": 1093.83,
+      "vertices_per_sec": 17553.0,
+      "repair_stats": {
+        "elapsed_ms": 1092.99,
+        "vertices_per_sec": 17566.5,
+        "excised_vertices": 136,
+        "inpainted_vertices": 136,
+        "relax_iterations": 6,
+        "surface_drift_rmse_vx": 0.0,
+        "surface_drift_p95_vx": 0.0,
+        "surface_drift_max_vx": 0.0,
+        "before_health_score": 98.26,
+        "after_health_score": 100.0,
+        "before_sheet_jump_edges": 11,
+        "after_sheet_jump_edges": 0,
+        "before_flipped_quads": 49,
+        "after_flipped_quads": 0,
+        "before_self_intersection_vertices": 56,
+        "after_self_intersection_vertices": 0,
+        "before_iso_stretch_median": 1.0174,
+        "after_iso_stretch_median": 1.015,
+        "before_iso_stretch_p95": 1.0275,
+        "after_iso_stretch_p95": 1.028,
+        "before_sym_dirichlet_p95": 2.0015,
+        "after_sym_dirichlet_p95": 2.0015
+      },
+      "sheet_jump_detection": {
+        "gt_jumps": 0,
+        "false_positive_edges": 11
+      },
+      "analytic_manifold_rmse_vx": 0.5111,
+      "analytic_manifold_p95_vx": 0.0463,
+      "analytic_manifold_max_vx": 15.9426,
+      "jump_elimination_pct": 100.0,
+      "flip_elimination_pct": 100.0,
+      "self_intersection_elimination_pct": 100.0
+    },
+    {
+      "scenario": "severe_uv_distortion",
+      "grid_shape": [
+        120,
+        160
+      ],
+      "valid_vertices_before": 19200,
+      "valid_vertices_after": 19200,
+      "wall_ms": 3037.79,
+      "vertices_per_sec": 6320.4,
+      "repair_stats": {
+        "elapsed_ms": 3037.44,
+        "vertices_per_sec": 6321.1,
+        "excised_vertices": 0,
+        "inpainted_vertices": 0,
+        "relax_iterations": 20,
+        "surface_drift_rmse_vx": 0.0,
+        "surface_drift_p95_vx": 0.0,
+        "surface_drift_max_vx": 0.0,
+        "before_health_score": 84.33,
+        "after_health_score": 98.65,
+        "before_sheet_jump_edges": 0,
+        "after_sheet_jump_edges": 0,
+        "before_flipped_quads": 0,
+        "after_flipped_quads": 0,
+        "before_self_intersection_vertices": 0,
+        "after_self_intersection_vertices": 0,
+        "before_iso_stretch_median": 1.3358,
+        "after_iso_stretch_median": 1.0496,
+        "before_iso_stretch_p95": 1.8334,
+        "after_iso_stretch_p95": 1.1175,
+        "before_sym_dirichlet_p95": 2.9382,
+        "after_sym_dirichlet_p95": 2.0252
+      },
+      "sheet_jump_detection": {
+        "gt_jumps": 0,
+        "false_positive_edges": 0
+      },
+      "analytic_manifold_rmse_vx": 0.1575,
+      "analytic_manifold_p95_vx": 0.2944,
+      "analytic_manifold_max_vx": 0.4593,
+      "jump_elimination_pct": 100.0,
+      "flip_elimination_pct": 100.0,
+      "self_intersection_elimination_pct": 100.0
+    },
+    {
+      "scenario": "combined_herculaneum_stress",
+      "grid_shape": [
+        160,
+        200
+      ],
+      "valid_vertices_before": 31158,
+      "valid_vertices_after": 31284,
+      "wall_ms": 5246.65,
+      "vertices_per_sec": 5962.7,
+      "repair_stats": {
+        "elapsed_ms": 5245.4,
+        "vertices_per_sec": 5964.1,
+        "excised_vertices": 471,
+        "inpainted_vertices": 597,
+        "relax_iterations": 20,
+        "surface_drift_rmse_vx": 0.0,
+        "surface_drift_p95_vx": 0.0,
+        "surface_drift_max_vx": 0.0,
+        "before_health_score": 82.1,
+        "after_health_score": 97.77,
+        "before_sheet_jump_edges": 96,
+        "after_sheet_jump_edges": 0,
+        "before_flipped_quads": 74,
+        "after_flipped_quads": 0,
+        "before_self_intersection_vertices": 422,
+        "after_self_intersection_vertices": 0,
+        "before_iso_stretch_median": 1.2926,
+        "after_iso_stretch_median": 1.0737,
+        "before_iso_stretch_p95": 1.6552,
+        "after_iso_stretch_p95": 1.1614,
+        "before_sym_dirichlet_p95": 2.6574,
+        "after_sym_dirichlet_p95": 2.0452
+      },
+      "sheet_jump_detection": {
+        "tp": 96,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "analytic_manifold_rmse_vx": 0.1779,
+      "analytic_manifold_p95_vx": 0.2891,
+      "analytic_manifold_max_vx": 3.9597,
+      "jump_elimination_pct": 100.0,
+      "flip_elimination_pct": 100.0,
+      "self_intersection_elimination_pct": 100.0
+    }
+  ]
+}

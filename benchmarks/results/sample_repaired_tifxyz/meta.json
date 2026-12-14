@@ -1,0 +1,26 @@
+{
+  "type": "seg",
+  "source": "scrollmesh-kit-benchmark",
+  "voxelsize_um": 7.91,
+  "repaired_by": "scrollmesh-kit",
+  "format": "tifxyz",
+  "uuid": "bench-s5-combined",
+  "scale": [
+    0.05,
+    0.05
+  ],
+  "bbox": [
+    [
+      2859.868408203125,
+      2902.927978515625,
+      235.83448791503906
+    ],
+    [
+      3549.822265625,
+      3488.71533203125,
+      3364.90869140625
+    ]
+  ],
+  "area_vx2": 12150030.8885,
+  "area_cm2": 7.602043
+}
